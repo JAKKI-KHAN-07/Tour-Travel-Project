@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tour and Travel</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="conatiner">
+        <nav class="navigation">
+            <div class="logo">
+                <h1>SKYWINGS</h1>
+
+            </div>
+            <ul>
+                <li><a href="">Home</a></li>
+                <li><a href="#book">Book</a></li>
+                <li><a href="#package">Packages</a></li>
+                <li><a href="#places">Explore Places</a></li>
+                <li><a href="#contact">Contact Us</a></li>
+
+
+            </ul>
+            
+            <button class="btnLogin-popup"  type="button" onclick="location.href='http://127.0.0.1:5500/login.html'">Log in / Sign Up</button>
+            
+        </nav>
+
+        <div class="main">
+            <div class="mainText">
+                <h1>Best Vacation Destination <br> For Your Holiday Dreams</h1>
+                <button type="button">Explore</button>    
+
+            </div>
+        </div>
+        <div class="book" id="book">
+            <div class="head">
+                <h1>Book <span>Your Place</span></h1>
+            </div>
+            <div class="booking">
+                <img src="IMAGES/1.jpg" alt="">
+                <div class="form">
+                    <h2>Book Your Place Now</h2>
+                    
+                    <p>Where to go</p>
+                    <input type="text" placeholder="Enter Place name">
+                    <p>Total Members</p>
+                    <input type="number" value="2">
+                    <p>Journey Start</p>
+                    <input type="date" >
+                    <p>Journey Ends</p>
+                    <input type="date" >
+                    <button id="submit">Submit</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="pack" id="package">
+            <div class="head">
+                <h1>Best <span> Packages</span></h1>
+            </div>
+            <div class="packages">
+                <div class="card">
+                    <img src="IMAGES/shimla1.jpeg" alt="">
+                    <h3>Manali</h3>
+                    <p> 2 week Tour</p>
+                    <p>$2000 only</p>
+                </div>
+                <div class="card">
+                    <div class="card">
+                        <img src="IMAGES/shimla2.jpeg" alt="">
+                        <h3>Mount Abu</h3>
+                        <p> 2 week Tour</p>
+                        <p>$1800 only</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card">
+                        <img src="IMAGES/shimla 3.jpeg" alt="">
+                        <h3>Shimla</h3>
+                        <p> 2 week Tour</p>
+                        <p>$2200 only</p>
+                    </div>
+                </div>
+                    
+                
+            </div>
+
+        </div>
+
+        <div class="best" id="places">
+            <div class="head">
+                <h1>Explore <span>Places</span></h1>
+            </div>
+            <div class="places">
+                <div class="placeCard">
+                    <img src="IMAGES/agra.jpeg" alt="">
+                    <div class="detail1">
+                        <h1>Agra, India</h1>
+                    <h1><p>209 km away</p></h1>
+                    <h1><p>$4300 Night</p></h1>
+
+                    </div>
+                    
+                </div>
+            </div>   
+                <div class="places">
+                    <div class="placeCard">
+                        <img src="IMAGES/Goa.jpeg" alt="">
+                        <h1>Goa, India</h1>
+                        <h1><p>315 km away</p></h1>
+                        <h1><p>$4300 Night</p></h1>
+                    </div>
+                </div>
+                    <div class="places">
+                        <div class="placeCard">
+                            <img src="IMAGES/Rajasthan.jpeg" alt="">
+                            <h1>Rajasthan, India</h1>
+                           <h1> <p>270km away</p></h1>
+                            <h1><p>$4300 Night</p></h1>
+                        </div>
+                    </div>
+
+        </div>
+        <div class="connect" id="contact">
+            <div class="head">
+                <h1>Contact <span>Us</span></h1>
+            </div>
+            <div class="contact">
+                <img src="IMAGES/contact us.avif" alt="">
+                <div class="contactForm">
+                    <p>Name</p>
+                    <input type="text" placeholder="Enter Name">
+                    <p>Email</p>
+                    <input type="text" placeholder="Enter Email">
+                    <button>Connect</button>
+                </div>
+            </div>
+        </div>
+        <div class="footer">
+            <div class="text">
+                <h3>About Us</h3>
+                <p>We offer comprehensive services,<br> including package tours,<br> FIT movement,<br> MICE, and more.</p>
+                
+                
+            </div>
+            <div class="text">
+                <h3>Tour</h3>
+                <p>Quality</p>
+                <p>Price</p>
+                <p>Afforadable</p>
+                <p>Exchange</p>
+            </div>
+            <div class="text">
+                <h3>Travel</h3>
+                <p>Good Home</p>
+                <p>Quality</p>
+                <p>Price</p>
+                <p>Service</p>
+            </div>
+            <div class="text">
+                <h3>Addesss</h3>
+                <p>Plot no.34,</p>
+                <p>Galaxy Park,</p>
+                <p>Ring Road,</p>
+                <p>Mumbai</p>
+            </div>
+            
+        </div>
+        
+
+
+    </div>
+    <script src="travel.js"></script>
+     <!-- Chatbot UI -->
+    <div id="chatbot-container">
+        <div id="chatbox">
+            <div id="chatlog"></div>
+            <div class="input-area">
+                <input id="chatInput" type="text" placeholder="Ask about tours...">
+                <button id="sendBtn">Send</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/rivescript@latest/dist/rivescript.min.js"></script>
+    <script src="chatbot.js"></script>
+
+    
+</body>
+</html>
